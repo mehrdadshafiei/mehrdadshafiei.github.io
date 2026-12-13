@@ -646,6 +646,7 @@
 .explore-header .explore-shell{width:min(490px,calc(100% - 56px));max-width:none;margin:30px 0 0 28px;padding:0}
 .explore-header .homepage-name{position:static;display:block;left:auto;right:auto;top:auto;margin:0;font-size:18px;line-height:1.4;text-align:left;letter-spacing:.04em;pointer-events:auto;text-shadow:0 2px 8px #000;background:transparent}
 .site-header.explore-header.is-scrolled .homepage-name{display:block}
+.explore-header .homepage-role{display:block;margin-top:5px;font-size:clamp(12px,.82em,15px);letter-spacing:.025em;font-weight:500}
 .explore-header .homepage-specialties{font-size:11px;margin-top:8px;letter-spacing:.1em}
 .explore-header .explore-menu{position:relative;margin-top:20px;pointer-events:auto}
 .explore-trigger{width:160px;justify-content:center;position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:9px;overflow:hidden;border:1px solid #ffffff66;border-radius:16px;background:linear-gradient(125deg,rgba(8,127,187,.72),rgba(103,84,218,.72) 48%,rgba(185,62,146,.72));background-size:250% 250%;color:#fff;padding:14px 20px;font:500 13px/1.4 Inter,system-ui,sans-serif;letter-spacing:.03em;cursor:pointer;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:explore-color-flow 7s ease-in-out infinite,explore-soft-glow 4s ease-in-out infinite;transition:transform .2s}
@@ -696,14 +697,6 @@
 .fitness-card-heading h3{flex:1 1 180px}
 .fitness-card-heading .fitness-weight{color:var(--cyan);font-size:.9rem;font-weight:650}
 </style>
-<style id="citation-social-styles">
-.explore-header .citation-social-links{display:flex;align-items:center;justify-content:center;gap:14px;width:160px;margin-top:12px;pointer-events:auto}
-.explore-header .citation-social-link{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;padding:10px;border-radius:50%;background:#e0f2ff;transition:transform .2s,background .2s}
-.explore-header .citation-social-link svg{display:block;width:28px;height:28px}
-.explore-header .citation-social-link:hover{transform:translateY(-2px);background:#f0f8ff}
-.explore-header .citation-social-link:focus-visible{outline:2px solid #fff;outline-offset:4px}
-@media(prefers-reduced-motion:reduce){.explore-header .citation-social-link{transition:none}}
-</style>
 </head>
 <body>
 <div class="research-background twin-background" aria-hidden="true">
@@ -713,13 +706,9 @@
   <button class="motion-toggle" id="motion-toggle" type="button" hidden>Pause background</button>
   <header class="site-header explore-header">
   <div class="container explore-shell">
-    <p class="homepage-name"><span>Mehrdad Shafiei Dizaji, Ph.D.</span><span class="homepage-specialties">DT | SHM | NDE | AI | FEA</span></p>
+    <p class="homepage-name"><span>Mehrdad Shafiei Dizaji, Ph.D.</span><span class="homepage-role">Structural Engineer (R&amp;D)</span><span class="homepage-specialties">DT | SHM | NDE | AI | FEA</span></p>
     <div class="explore-menu">
       <button class="explore-trigger" type="button" aria-expanded="false" aria-controls="explore-navigation"><span class="explore-sparkle" aria-hidden="true">✦</span><span>Explore</span></button>
-      <div class="citation-social-links" role="group" aria-label="Social profiles">
-        <a class="citation-social-link" href="https://www.linkedin.com/in/mehrdad-shafiei-dizaji-5aaa3030/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg fill="#0A66C2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5A2.2 2.2 0 1 1 5.2 8a2.2 2.2 0 0 1 0-4.5ZM3.3 9.5h3.8V21H3.3V9.5Zm6.1 0H13v1.6h.1c.5-.9 1.7-2 3.6-2 3.9 0 4.6 2.5 4.6 5.9v6h-3.8v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9.4V9.5Z"/></svg></a>
-        <a class="citation-social-link" href="https://www.youtube.com/@MehrdadShafieiDizaji1819" target="_blank" rel="noopener noreferrer" aria-label="YouTube (opens in a new tab)" title="YouTube"><svg fill="#FF0000" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M9.5 8.5h6v7h-6z"/><path d="M23 12s0-3.3-.42-4.9a3 3 0 0 0-2.1-2.12C18.63 4.5 12 4.5 12 4.5s-6.63 0-8.48.48A3 3 0 0 0 1.42 7.1C1 8.7 1 12 1 12s0 3.3.42 4.9a3 3 0 0 0 2.1 2.12c1.85.48 8.48.48 8.48.48s6.63 0 8.48-.48a3 3 0 0 0 2.1-2.12C23 15.3 23 12 23 12Zm-13.2 3.2V8.8L15.5 12l-5.7 3.2Z"/></svg></a>
-      </div>
       <div class="explore-panel-wrap" id="explore-navigation" hidden>
         <div class="explore-panel"><nav aria-label="Main navigation">
         <a data-submenu="nav-sub-about" aria-controls="nav-sub-about" aria-expanded="false" href="#about"><svg class="nav-picture" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="nav-icon-tile" x="0.5" y="0.5" width="47" height="47" rx="13" stroke="none"/><circle cx="24" cy="16" r="7"/><path d="M10 40v-4c0-7 6-11 14-11s14 4 14 11v4"/><path d="M18 39h12"/></svg><span>About me</span></a>
