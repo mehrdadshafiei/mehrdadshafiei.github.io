@@ -47,11 +47,11 @@ h3{font-size:clamp(1.15rem,1.55vw,1.38rem);letter-spacing:-.025em}
 .view-cv{padding:9px 17px;border:1px solid #ffffff96;font-size:.9rem}
 .view-cv:hover{color:var(--navy);background:white}
 .nav-toggle{display:none}
-.hero{min-height:clamp(560px,70vh,704px);min-height:clamp(560px,70svh,704px);position:relative;display:flex;align-items:center;justify-content:center;background:var(--navy);color:white;isolation:isolate;overflow:hidden;background:var(--navy) url("assets/tate-data-center-walkthrough.jpg") center 54% / cover}
+.hero{min-height:100vh;min-height:100dvh;position:relative;display:flex;align-items:center;justify-content:center;background:var(--navy);color:white;isolation:isolate;overflow:hidden;background:var(--navy) url("assets/tate-data-center-walkthrough.jpg") center 54% / cover}
 .hero video,.hero::before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 54%;z-index:-2}
 .hero::before{content:"";z-index:-1;background:linear-gradient(180deg,rgba(2,17,31,.81) 0%,rgba(3,23,40,.54) 43%,rgba(2,22,39,.42) 72%,rgba(1,17,32,.77)),linear-gradient(95deg,rgba(1,24,44,.28),rgba(2,18,34,.16))}
 .intro-name{display:flex;align-items:center;flex-direction:column;text-align:center;padding-top:calc(var(--bar) + 46px);padding-bottom:70px}
-#name{font-size:clamp(2.65rem,5.12vw,4.85rem);letter-spacing:-.045em;line-height:1.13;text-shadow:0 2px 20px #05132256}
+#name{font-size:clamp(2rem,3.55vw,3.25rem);letter-spacing:-.045em;line-height:1.13;text-shadow:0 2px 20px #05132256}
 #name small{font-size:.63em;letter-spacing:-.036em;font-weight:400;color:#f0f7fb}
 .role{display:flex;align-items:center;gap:18px;margin:16px 0 8px;font-size:clamp(1.3rem,2.05vw,1.8rem);line-height:1.45;letter-spacing:-.018em;font-weight:700}
 .role::before,.role::after{content:"";width:36px;height:2px;background:var(--bright)}
@@ -154,8 +154,7 @@ footer{background:var(--navy);color:white;padding-top:var(--space)}
   .insignia{width:39px}.identity{font-size:1.15rem;gap:7px}.view-cv{padding:8px 13px;font-size:.82rem;gap:9px}
   .bar{gap:12px}
   .intro-name{padding-block:calc(var(--bar) + 42px) 82px}
-  #name{font-size:clamp(2.18rem,6.1vw,2.9rem)}
-  .hero{min-height:clamp(525px,69svh,620px)}
+  #name{font-size:clamp(1.5rem,7vw,2rem)}
   .specialties{font-size:.88rem}.specialties span+span:before{margin:0 10px}
   .role{gap:12px;margin:16px 0 10px}.role::before,.role::after{width:26px}
   .explore{margin-top:25px;font-size:.96rem;padding:13px 21px}
@@ -181,7 +180,6 @@ footer{background:var(--navy);color:white;padding-top:var(--space)}
   .reach{padding-bottom:36px}.copyright{padding:24px 0}
 }
 @media(max-width:550px){
-  #name{font-size:clamp(2.05rem,9.4vw,3rem);line-height:1.14;max-width:9.8em}
   #name>span{display:inline-block}
   #name small{font-size:.57em;display:inline-block;white-space:nowrap}
   .specialties{max-width:310px;gap:3px 0}
@@ -202,6 +200,19 @@ footer{background:var(--navy);color:white;padding-top:var(--space)}
   .specialties span+span:before{margin:0 7px}
   .mail{font-size:.94rem}
   .nav-actions{gap:8px}
+}
+/* Keep the opening screen and its playback controls together on short displays. */
+@media(max-height:540px){
+  .intro-name{padding-block:calc(var(--bar) + 14px) 60px}
+  .role{margin-block:8px 4px}
+  .explore{margin-top:14px;padding:10px 20px}
+  .portrait{margin-top:16px;width:66px}
+  .reel{bottom:10px}
+}
+@media(min-width:551px) and (max-height:420px){
+  .intro-name{padding-block:calc(var(--bar) + 10px) 14px}
+  .portrait{width:56px;margin-top:12px}
+  .role{font-size:1.2rem}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
